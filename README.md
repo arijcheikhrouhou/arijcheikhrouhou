@@ -26,7 +26,7 @@
 | 🛒 [ecommerce-electronics](https://github.com/arijcheikhrouhou/ecommerce-electronics) | Site e-commerce complet avec espace client et administrateur | PHP POO, MySQL, JS |
 | 🎓 [bideya-boost](https://github.com/arijcheikhrouhou/bideya-boost) | Plateforme d'orientation pour étudiants tunisiens | Next.js, Tailwind |
 | 🖐️ [fingerprint-matching](https://github.com/arijcheikhrouhou/fingerprint-matching) | Comparaison d'empreintes digitales par traitement d'image (SSIM) | Python, scikit-image |
-
+| 🛡️ [SentinelPath](https://github.com/emirghdiri/ai-cybersecurity-agent) | Plateforme de cybersécurité assistée par IA : moteur d'analyse déterministe (collecte SSH, CVE/CVSS via NVD, graphe et chemins d'attaque NetworkX, scoring de risque) + agent IA (LLM tool-calling, Groq) qui explique les résultats | Python, FastAPI, NetworkX, Groq API, Docker |
 ---
 
 ## 📫 Contact
